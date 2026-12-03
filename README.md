@@ -115,22 +115,23 @@
 - **Artilect TechFest:** Coordinated college technical event teams, participants, and event execution.
 - **NSS Volunteer:** Participated in community service initiatives, demonstrating teamwork and coordination.
 
-## 📊 GitHub Statistics
+## 🔥 GitHub Streak
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RutwijLandge&show_icons=true&theme=tokyonight&hide_border=true" alt="Rutwij's GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RutwijLandge&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
+  <img src="https://streak-stats.demolab.com/?user=RutwijLandge&theme=tokyonight&hide_border=true" alt="Rutwij's GitHub contribution streak">
 </div>
+
+## 📈 GitHub Contributions
+
+GitHub's native contribution calendar is displayed automatically on your profile page below the profile README. You can view it here:
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=RutwijLandge&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+  <a href="https://github.com/RutwijLandge">
+    <img src="https://img.shields.io/badge/View-GitHub%20Contribution%20Calendar-238636?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub contribution calendar">
+  </a>
 </div>
 
-## 📈 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RutwijLandge&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph">
-</div>
+> Note: The streak card above is provided by an external service. GitHub's own contribution calendar is the most reliable place to view your daily contribution activity.
 
 ---
 
@@ -141,3 +142,4 @@
 **Let's connect, collaborate, and build something meaningful. Happy Coding!**
 
 </div>
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/efe7eedc-3b5a-4f33-bb71-32dad9ff17e1" />
